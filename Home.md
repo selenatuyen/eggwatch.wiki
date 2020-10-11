@@ -2,6 +2,7 @@ Welcome to the eggwatch wiki!
 
 ### P0 Features
 * Chingu growth
+* Death
 * Food
 * Poop
 
