@@ -7,6 +7,7 @@ Welcome to the eggwatch wiki!
 
 ### P1 Features
 * Getting sick
+* Store
 
 ### Frontend Components
 * Chingu
