@@ -13,3 +13,6 @@ Welcome to the eggwatch wiki!
 * Chingu
 * Canvas
 * Item (food)
+* Inventory
+* Poop
+* Toilet button
