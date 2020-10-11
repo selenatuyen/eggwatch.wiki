@@ -12,6 +12,7 @@ Welcome to the eggwatch wiki!
 
 ### Frontend Components
 * Chingu
+  * baby, child, adult
 * Canvas
 * Item (food)
 * Inventory
